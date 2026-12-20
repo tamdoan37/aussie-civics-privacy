@@ -1,5 +1,8 @@
-# Aussie Civics privacy policy
+# Aussie Civics privacy policy (moved)
 
-https://tamdoan37.github.io/aussie-civics-privacy/privacy.html
+The policy now lives at https://proodoslearn.com/apps/aussie-civics/privacy/
 
-Contact: tamdoan37@hotmail.com
+`privacy.html` here forwards visitors to that address, so links in app store
+listings keep working.
+
+Contact: proodoslearn@gmail.com
